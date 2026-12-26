@@ -1,0 +1,13 @@
+{
+  "version": "13.1",
+  "notes": "v13.1 更新内容：\n- 新增 GitHub 自动检查更新，启动时自动检测新版本\n- 设置页可手动“检查更新”，发现新版本弹窗提示\n- 安卓端一键下载 APK 并调起系统安装（自动尝试多条加速线路）\n- Windows 桌面端一键下载 exe，自动替换并重启\n- 优化更新检查速度，多条更新源并发探测",
+  "published_at": "2026-12-26T05:00:19Z",
+  "html_url": "https://github.com/CZY1408/conan-music/releases/tag/v13.1",
+  "tag_name": "v13.1",
+  "apk_url": "https://github.com/CZY1408/conan-music/releases/download/v13.1/Conan.apk",
+  "exe_url": "https://github.com/CZY1408/conan-music/releases/download/v13.1/Conan.exe",
+  "apk_size": 5435561,
+  "exe_size": 22949382,
+  "apk_sha256": "7a195b02fa3147c0d16d263c325237ecad8233eca1e2cb8956ec2c15943e0225",
+  "exe_sha256": "49b3c7dee40046741f1a6668d7abf5a62775437d817ca963831b8fc2f41ff7bc"
+}
