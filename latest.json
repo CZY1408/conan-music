@@ -1,13 +1,13 @@
 {
-  "version": "13.2",
-  "notes": "v13.2 更新内容：\n- 修复底部导航栏和迷你播放器遮挡页面最后按钮/内容的问题，所有页面底部统一留足安全距离\n- 歌手库扩充到 46,981 位（从酷狗歌手库分类抓取并按歌手 ID 去重，内置离线可浏览）\n- 歌手页新增 全部 / 热门 / 华语男 / 华语女 / 组合 / 欧美 / 日韩 / 其他 / 音乐人 分类\n- 歌手列表每页 60 位，支持“加载更多歌手”和滚动到底自动加载，卡片显示粉丝数",
-  "published_at": "2026-12-26T05:38:17Z",
-  "html_url": "https://github.com/CZY1408/conan-music/releases/tag/v13.2",
-  "tag_name": "v13.2",
-  "apk_url": "https://github.com/CZY1408/conan-music/releases/download/v13.2/Conan.apk",
-  "exe_url": "https://github.com/CZY1408/conan-music/releases/download/v13.2/Conan.exe",
-  "apk_size": 6896734,
-  "exe_size": 24238679,
-  "apk_sha256": "80674281bb732a5dd8c21f99ec242cdb447c0ff6152a56aa1250e07c0f2a2cd2",
-  "exe_sha256": "988ad7d65b68fdd885340f48c998bee0f85487675667a19070eeaaf663c389c1"
+  "version": "13.3",
+  "notes": "v13.3 更新内容：\n- 修复歌手详情页/专辑页歌曲行左侧图标只显示歌名首字、不显示专辑封面的问题，改为读取酷狗 union_cover 真实封面（带兜底与 https）\n- 歌手页新增全库搜索（中文 + 拼音首字母，如 zjl）、A-Z 首字母索引、分类交叉筛选，全库 46,981 位歌手分批/滚动懒加载\n- 首页新增「场景歌单」（学习专注/运动燃脂/睡前放松/通勤路上/深夜 emo/治愈系）、「猜你喜欢」入口、「✨ 新歌速递」和「🔥 热门歌手」横向头像栏\n- 搜索增强：默认 / 💎 音质优先 / ⏱ 时长 / 🔤 歌名 排序 + ✨ 仅高品质筛选，显示筛选数量；搜索联想追加歌手库匹配，点击直达歌手页\n- 播放页视觉升级：专辑封面动态氛围光晕、封面外圈播放进度环、歌词发光强度滑杆，MediaSession 媒体信息与操作按钮\n- 播放进度记忆：每 4 秒保存当前歌曲与进度，重新打开自动续播并提示，可在设置中关闭或清空\n- 下载管理中心：统一管理下载队列，实时进度、暂停/继续/重试/取消/移除、一键重试全部失败、清理已完成/失败、自动归档开关、批量下载当前列表\n- 下载增强：安卓端 HTTP Range 断点续传、暂停/继续/取消；桌面端更新包断点续传 + SHA-256 校验\n- 更新体验升级：多线路下载、取消保留进度可续传、SHA-256 校验、失败自动切换线路、Wi-Fi 下自动下载新版本并提示安装\n- 本地音乐体检：按「歌手 + 歌名」检测重复歌曲，支持去重播放、存为歌单、重新扫描\n- 多端同步扩展：账号同步除歌单外，新增播放进度、上次播放位置、歌词发光/皮肤/倍速等设置\n- 其他：稳定性与懒加载优化，修复若干界面细节问题",
+  "published_at": "2026-12-26T08:21:20Z",
+  "html_url": "https://github.com/CZY1408/conan-music/releases/tag/v13.3",
+  "tag_name": "v13.3",
+  "apk_url": "https://github.com/CZY1408/conan-music/releases/download/v13.3/Conan.apk",
+  "exe_url": "https://github.com/CZY1408/conan-music/releases/download/v13.3/Conan.exe",
+  "apk_size": 7002245,
+  "exe_size": 24262519,
+  "apk_sha256": "f10665ea9abb9b2c84d2034820ce437be94e6bac40e8ea699dee54ff32376d41",
+  "exe_sha256": "6fc6f1b4a9a370e044afaedaffb67ffd3c05ffdb0abfa7a9d277ca6e3915f5f5"
 }
