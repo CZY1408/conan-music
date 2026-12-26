@@ -1,13 +1,13 @@
 {
-  "version": "13.1",
-  "notes": "v13.1 更新内容：\n- 新增 GitHub 自动检查更新，启动时自动检测新版本\n- 设置页可手动“检查更新”，发现新版本弹窗提示\n- 安卓端一键下载 APK 并调起系统安装（自动尝试多条加速线路）\n- Windows 桌面端一键下载 exe，自动替换并重启\n- 优化更新检查速度，多条更新源并发探测",
-  "published_at": "2026-12-26T05:00:19Z",
-  "html_url": "https://github.com/CZY1408/conan-music/releases/tag/v13.1",
-  "tag_name": "v13.1",
-  "apk_url": "https://github.com/CZY1408/conan-music/releases/download/v13.1/Conan.apk",
-  "exe_url": "https://github.com/CZY1408/conan-music/releases/download/v13.1/Conan.exe",
-  "apk_size": 5435561,
-  "exe_size": 22949382,
-  "apk_sha256": "7a195b02fa3147c0d16d263c325237ecad8233eca1e2cb8956ec2c15943e0225",
-  "exe_sha256": "49b3c7dee40046741f1a6668d7abf5a62775437d817ca963831b8fc2f41ff7bc"
+  "version": "13.2",
+  "notes": "v13.2 更新内容：\n- 修复底部导航栏和迷你播放器遮挡页面最后按钮/内容的问题，所有页面底部统一留足安全距离\n- 歌手库扩充到 46,981 位（从酷狗歌手库分类抓取并按歌手 ID 去重，内置离线可浏览）\n- 歌手页新增 全部 / 热门 / 华语男 / 华语女 / 组合 / 欧美 / 日韩 / 其他 / 音乐人 分类\n- 歌手列表每页 60 位，支持“加载更多歌手”和滚动到底自动加载，卡片显示粉丝数",
+  "published_at": "2026-12-26T05:38:17Z",
+  "html_url": "https://github.com/CZY1408/conan-music/releases/tag/v13.2",
+  "tag_name": "v13.2",
+  "apk_url": "https://github.com/CZY1408/conan-music/releases/download/v13.2/Conan.apk",
+  "exe_url": "https://github.com/CZY1408/conan-music/releases/download/v13.2/Conan.exe",
+  "apk_size": 6896734,
+  "exe_size": 24238679,
+  "apk_sha256": "80674281bb732a5dd8c21f99ec242cdb447c0ff6152a56aa1250e07c0f2a2cd2",
+  "exe_sha256": "988ad7d65b68fdd885340f48c998bee0f85487675667a19070eeaaf663c389c1"
 }
