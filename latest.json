@@ -1,13 +1,13 @@
 {
-  "version": "13.7",
-  "notes": "Conan 音乐 v13.7 · 手机遥控电脑版 & 播放/图库修复\n\n【手机遥控电脑版（新）】\n- 电脑版：设置 → 手机遥控电脑版，开启后显示二维码、局域网地址和 6 位配对码\n- 手机扫码即可打开遥控页（同一 Wi-Fi），不用装新 App：支持播放/暂停、上一首/下一首、拖动进度、调音量、切播放模式、点播放队列切歌\n- 遥控页实时同步电脑端正在播放的歌曲、封面、当前与下一句歌词、播放进度和播放队列\n- 配对码可随时更换；换码或重启电脑端后旧连接自动失效；关闭开关立即停止遥控服务\n- 手机与电脑不在同一网络或电脑没开时，遥控页会提示「电脑离线」；首次使用如手机打不开，请允许 Windows 防火墙放行\n\n【歌词疯狂滚动修复】\n- 修复播放周深《Something》等带大段片头制作名单的歌曲时，歌词区疯狂滚动、高频刷新的问题\n- 歌词里连续出现的制作名单（母带工程师、出品人、项目统筹等）自动合并为一个稳定显示的歌词块，不再逐行抢滚动；正常歌曲的逐字歌词与高亮不受影响\n\n【图库选壁纸修复】\n- 修复安卓版点「从相册选图」自定义壁纸不弹出系统图库的问题：补齐 WebView 文件选择器，支持从相册/图片选择并回传\n- 自定义壁纸入口改为复用离屏文件选择框，兼容部分对隐藏输入框不响应机型；选图后仍自动压缩保存，支持暗度与模糊调节\n\n【版本号】\n- Android versionCode 26 / versionName 13.7\n- Windows APP_VERSION 13.7\n- 前端版本号统一 13.7\n\n（历史版本更新说明见 GitHub Releases）",
-  "published_at": "2026-12-29T11:10:35Z",
-  "html_url": "https://github.com/CZY1408/conan-music/releases/tag/v13.7",
-  "tag_name": "v13.7",
-  "apk_url": "https://github.com/CZY1408/conan-music/releases/download/v13.7/Conan.apk",
-  "exe_url": "https://github.com/CZY1408/conan-music/releases/download/v13.7/Conan.exe",
-  "apk_size": 13830217,
-  "exe_size": 31718743,
-  "apk_sha256": "023b4c4cf5256fdbfdd9a1540334fed66726cd283f2dcd4ba8cae1a8b27879d1",
-  "exe_sha256": "38afe2111edd01a4dda24edff0ae24d8aa4993f077468f66a9251cc56f4d3573"
+  "version": "13.8",
+  "notes": "Conan 音乐 v13.8 · 复读学习模式（A-B / 单句歌词循环 / 倍速保持音调 / 播完 N 首停止）\n\n【复读 · 学习模式（新）】\n- 播放页工具栏新增「复读」按钮，设置里也新增「复读 · 学习模式」入口（带当前状态摘要）\n- A-B 反复听：播放到起点点「设 A 点」，到终点点「设 B 点」，立即在两点之间循环；支持重新设点，关闭按钮置灰提示\n- 单句歌词循环：开启后锁定当前正在唱的这句歌词反复循环；切歌自动关闭，另有单独开关\n- 倍速播放升级：新增 0.5x 慢速，共 0.5x / 0.75x / 1x / 1.25x / 1.5x / 1.75x / 2x 七档；新增「保持音调（变速不变声）」，练歌、听书不变声\n- 播完 N 首后停止：支持 1 / 3 / 5 / 10 首，自动连播时每完整播完一首扣减，到点自动暂停；手动切歌不计入\n- 播放页顶部会有「A-B / 单句 / 剩 N 首」小角标；学习模式弹窗实时显示歌曲、进度、A/B 标记、循环次数\n- 电脑版快捷键：A 设 A 点 · B 设 B 点 · X 关闭复读 · [ / ] 调倍速\n\n【细节与兼容】\n- 单句循环改为锁定开启时的那句歌词，修复系统提前 0.15 秒切到下一行时漏掉循环点的问题；切后台/锁屏时也有 timeupdate 兜底\n- 倍速与保持音调会记住上次选择，重开 App 仍生效\n- v13.7 的手机遥控电脑版、主题商店 2.0、密集歌词折叠、图库选壁纸修复全部保留\n\n【版本号】\n- Android versionCode 27 / versionName 13.8\n- Windows APP_VERSION 13.8\n- 前端版本号统一 13.8\n\n（历史版本更新说明见 GitHub Releases）",
+  "published_at": "2026-12-29T11:40:43Z",
+  "html_url": "https://github.com/CZY1408/conan-music/releases/tag/v13.8",
+  "tag_name": "v13.8",
+  "apk_url": "https://github.com/CZY1408/conan-music/releases/download/v13.8/Conan.apk",
+  "exe_url": "https://github.com/CZY1408/conan-music/releases/download/v13.8/Conan.exe",
+  "apk_size": 13841230,
+  "exe_size": 31726833,
+  "apk_sha256": "70483750bef076db89694fd977d88d245053b06f5e7ea85da371402683194fd5",
+  "exe_sha256": "38908e02f908109f39992c61c452e1187546ba20fa22b70724e0a80c2f05ed4d"
 }
