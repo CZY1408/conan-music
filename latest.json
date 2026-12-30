@@ -1,17 +1,15 @@
 {
-  "version": "14.0.1",
-  "notes": "Conan 音乐 v14.0.1 更新说明\n\n【紧急修复】自动更新下载失败\n· 修复 v14.0 自动更新提示“下载失败：failed to connect…”的问题\n· 安装包新增国内可用 CDN 主线路，自动更新不再只依赖 GitHub 直连\n· 更新线路扩充到 6 条并重新排序，失效线路自动跳过，连接超时更短\n· 修复失败后点“重试下载”没反应的问题：按钮会重新解锁，并轮换备选线路\n· 新增「用浏览器下载安装包」按钮：内置线路都不通时，一键跳到系统浏览器下载\n· 下载失败提示改为中文说明，不再显示英文报错\n\n【保留 v14.0 新功能】K歌房 · 跟唱录音\n· 播放页「K歌」按钮，或 设置 → v14.0 新功能\n· 歌词提词、12 条跳动电平条、一键麦克风录音（最长 5 分钟）\n· 录音时自动播放伴奏，伴奏音量可独立调节\n· 本机最多保留最近 20 条录音，可回放 / 删除 / 清空\n· 安卓首次录音会申请麦克风权限\n\n【安装提示】\n· 如果旧版自动更新仍失败，请直接下载 v14.0.1 手动安装；装好后以后更新会自动走新线路",
-  "published_at": "2026-12-30T10:43:46Z",
-  "html_url": "https://github.com/CZY1408/conan-music/releases/tag/v14.0.1",
-  "tag_name": "v14.0.1",
-  "apk_url": "https://aka.doubaocdn.com/s/oZiaUIuBn3",
-  "apk_mirrors": [
-    "https://github.com/CZY1408/conan-music/releases/download/v14.0.1/Conan.apk"
-  ],
-  "exe_url": "https://github.com/CZY1408/conan-music/releases/download/v14.0.1/Conan.exe",
+  "version": "14.2",
+  "notes": "Conan 音乐 v14.2 更新说明\n\n【新功能】每日推荐 2.0\n· 首页「每日推荐」全面升级：综合热歌、TOP500、新歌、飙升榜和偏好歌手，每天为你混排 30 首\n· 每天首次打开自动生成当日推荐并缓存，当天再次打开不会乱变\n· 新增每日推荐信息条：显示偏好歌手和当前批次，支持「▶ 播放」全部与「换一批」\n· 点「换一批」会重新组合排列，每次都有新鲜感\n\n【新功能】K歌房 2.0\n· 录音作品支持收藏★、重命名、按「全部/收藏」筛选、单独导出\n· 列表显示收藏数和累计占用大小，保存后重开软件不丢失\n· 一键导出录音到「音乐/Conan录音」，浏览器环境下自动改为文件下载\n· 重命名采用应用内弹窗，不用再忍受系统输入框\n\n【新功能】下载进度胶囊\n· 首页右下角新增下载进度胶囊，实时显示正在下载的歌曲和进度百分比\n· 多个任务同时下载时显示「下载中 N 首 · 平均 xx%」与当前歌曲名\n· 点击胶囊直接打开下载管理中心；没有下载任务时自动隐藏\n\n【新功能】稳定性与错误日志\n· 自动记录页面异常与异步错误，最多保留最近 30 条，15 秒内重复报错自动合并\n· 设置 →「稳定性与错误日志」可查看已记录异常数量、一键清空或导出诊断日志\n· 设置里新增「v14.2 新功能」快捷入口：每日推荐 2.0 / K歌房 2.0 / 稳定性与错误日志\n\n【安装提示】\n· 手机端直接安装 APK 覆盖旧版即可，签名不变，已有歌单、录音和设置不会丢失\n· 电脑端直接运行新版 EXE，原有设置和本地数据自动保留",
+  "published_at": "2026-12-30T11:33:04Z",
+  "html_url": "https://github.com/CZY1408/conan-music/releases/tag/v14.2",
+  "tag_name": "v14.2",
+  "apk_url": "https://github.com/CZY1408/conan-music/releases/download/v14.2/Conan.apk",
+  "apk_mirrors": [],
+  "exe_url": "https://github.com/CZY1408/conan-music/releases/download/v14.2/Conan.exe",
   "exe_mirrors": [],
-  "apk_size": 17328658,
-  "exe_size": 34183812,
-  "apk_sha256": "ea9052002e05265321f920acc4de056c818cb7fbf6cd9d11c9af26052ead4284",
-  "exe_sha256": "3e1f9a81d0c0902e6f9bf09b5bd7ad6e416649dc9b52811f49a6d9bb64c44474"
+  "apk_size": 17343143,
+  "exe_size": 35184909,
+  "apk_sha256": "af28368c94f01db028f6cb33868d7b3da464e54b255643e138fd68b5bc8dc6ef",
+  "exe_sha256": "ccbd328135e9bc28dea416b4763d8c0b079391a9dbbf98997ec44b64628d5cb9"
 }
