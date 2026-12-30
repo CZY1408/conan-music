@@ -1,13 +1,15 @@
 {
-  "version": "14.0",
-  "notes": "Conan 音乐 v14.0 更新说明\n\n【新功能】K歌房 · 跟唱录音\n· 播放页工具栏新增「K歌」按钮，也可在 设置 → v14.0 新功能 进入\n· 跟着歌词提词跟唱：实时显示当前句 / 下一句歌词，环形动效舞台 + 12 条跳动电平条\n· 一键麦克风录音，最长 5 分钟，太短自动取消；支持录音时自动播放伴奏\n· 伴奏音量独立调节，停录后自动暂停伴奏方便试听\n· 我的录音保存在本机（最多保留最近 20 条），可随时回放、删除、清空，重开软件不丢\n· 支持无歌曲自由清唱；安卓首次使用会申请麦克风权限\n\n【适配】\n· 电脑版与手机版界面、浅色主题均已适配\n· 电脑版不强制置顶，可正常切到其他窗口\n\n【安装提示】\n· 安卓版直接覆盖安装即可，桌面版运行 Conan音乐.exe",
-  "published_at": "2026-12-29T12:37:54Z",
-  "html_url": "https://github.com/CZY1408/conan-music/releases/tag/v14.0",
-  "tag_name": "v14.0",
-  "apk_url": "https://github.com/CZY1408/conan-music/releases/download/v14.0/Conan.apk",
-  "exe_url": "https://github.com/CZY1408/conan-music/releases/download/v14.0/Conan.exe",
-  "apk_size": 17327666,
-  "exe_size": 35171337,
-  "apk_sha256": "5b2567134173b2d532dd01b9008767a43e2cc73041026f4fbf4d92992d264c51",
-  "exe_sha256": "8452f133df8ef2fe5a72a0679368bf54301f0fafd6828d2082551da6cb245e0f"
+  "version": "14.0.1",
+  "notes": "Conan 音乐 v14.0.1 更新说明\n\n【紧急修复】自动更新下载失败\n· 修复 v14.0 自动更新提示“下载失败：failed to connect…”的问题\n· 安装包新增国内可用 CDN 主线路，自动更新不再只依赖 GitHub 直连\n· 更新线路扩充到 6 条并重新排序，失效线路自动跳过，连接超时更短\n· 修复失败后点“重试下载”没反应的问题：按钮会重新解锁，并轮换备选线路\n· 新增「用浏览器下载安装包」按钮：内置线路都不通时，一键跳到系统浏览器下载\n· 下载失败提示改为中文说明，不再显示英文报错\n\n【保留 v14.0 新功能】K歌房 · 跟唱录音\n· 播放页「K歌」按钮，或 设置 → v14.0 新功能\n· 歌词提词、12 条跳动电平条、一键麦克风录音（最长 5 分钟）\n· 录音时自动播放伴奏，伴奏音量可独立调节\n· 本机最多保留最近 20 条录音，可回放 / 删除 / 清空\n· 安卓首次录音会申请麦克风权限\n\n【安装提示】\n· 如果旧版自动更新仍失败，请直接下载 v14.0.1 手动安装；装好后以后更新会自动走新线路",
+  "published_at": "2026-12-30T10:43:46Z",
+  "html_url": "https://github.com/CZY1408/conan-music/releases/tag/v14.0.1",
+  "tag_name": "v14.0.1",
+  "apk_url": "https://github.com/CZY1408/conan-music/releases/download/v14.0.1/Conan.apk",
+  "apk_mirrors": [],
+  "exe_url": "https://github.com/CZY1408/conan-music/releases/download/v14.0.1/Conan.exe",
+  "exe_mirrors": [],
+  "apk_size": 17328658,
+  "exe_size": 34183812,
+  "apk_sha256": "ea9052002e05265321f920acc4de056c818cb7fbf6cd9d11c9af26052ead4284",
+  "exe_sha256": "3e1f9a81d0c0902e6f9bf09b5bd7ad6e416649dc9b52811f49a6d9bb64c44474"
 }
