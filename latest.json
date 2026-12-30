@@ -4,8 +4,10 @@
   "published_at": "2026-12-30T10:43:46Z",
   "html_url": "https://github.com/CZY1408/conan-music/releases/tag/v14.0.1",
   "tag_name": "v14.0.1",
-  "apk_url": "https://github.com/CZY1408/conan-music/releases/download/v14.0.1/Conan.apk",
-  "apk_mirrors": [],
+  "apk_url": "https://aka.doubaocdn.com/s/oZiaUIuBn3",
+  "apk_mirrors": [
+    "https://github.com/CZY1408/conan-music/releases/download/v14.0.1/Conan.apk"
+  ],
   "exe_url": "https://github.com/CZY1408/conan-music/releases/download/v14.0.1/Conan.exe",
   "exe_mirrors": [],
   "apk_size": 17328658,
