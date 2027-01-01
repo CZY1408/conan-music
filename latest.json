@@ -1,17 +1,19 @@
 {
-  "version": "15.1",
-  "notes": "Conan 音乐 v15.1 更新说明\n—— 手机扫码确认登录 · 13 种 React Bits 动效回归 · 双语歌词大修\n\n【自建“微信式”扫码确认登录】\n· 电脑登录弹窗新增「手机扫码确认登录」：右侧自动生成登录二维码 + 6 位登录码\n· 手机 App 先登录自己的账号，在登录弹窗里点「扫码确认电脑登录」，用相机扫一下电脑上的二维码\n· 手机弹出确认卡片，点「确认登录」后电脑自动登录同一个账号并同步歌单、收藏；全程不经过微信官方审核，零费用\n· 扫码不方便时，也可以在手机里输入电脑屏幕上的 6 位登录码完成确认\n· 二维码 3 分钟有效、一次一码，登录码校验旧消息，防止撞码；原账号密码登录照常可用\n\n【React Bits 风格动态效果回归 + 13 种新动效】\n· 恢复之前为了流畅被关掉的极光、渐变字、Logo 光环、均衡器跳动等效果\n· 新增 13 种动效：Aurora 极光、Gradient Text 渐变字、Shiny Text 流光字、Star Border 星芒边框、Split Text 分字入场、Blur Text 模糊聚焦、Decrypted Text 解码文字、Spotlight Card 聚光卡片、Tilted Card 3D 倾斜卡片、Magnetic Button 磁吸按钮、Click Spark 点击星火、Meteors 流星雨、Orb 光球\n· 设置 → v15.1 新功能 新增「动态特效」总开关，手机端和低配模式会自动降级，关闭后回到轻量静态外观\n\n【双语歌词修复：中文歌不再乱翻译，英文歌不再只翻几句】\n· 之前中文歌也会去匹配同名歌的翻译，出现“宝贝，我的宝贝”这种乱入；现在自动识别歌词语言，中文歌彻底不翻译、不请求翻译接口\n· 英文等外文歌改为用网易云原词与翻译按“歌词文本”逐句对齐，不再只靠时间戳相近匹配；歌词源和网易云时间轴差几秒也能整首翻译\n· 新增整曲时间差兜底、同名歌手时长校验、原词覆盖率校验：不是同一首歌就宁可不翻，不再贴错歌的翻译\n· 翻译缓存升级为 v2，旧的错误翻译缓存自动作废；设置里的「双语歌词」开关继续保留\n\n【版本】\n· 手机版 versionName 15.1（versionCode 40），电脑版 15.1，保持原有签名，可直接覆盖安装",
-  "published_at": "2027-01-01T07:35:14Z",
-  "html_url": "https://github.com/CZY1408/conan-music/releases/tag/v15.1",
-  "tag_name": "v15.1",
-  "apk_url": "https://aka.doubaocdn.com/s/SmUZT3LVfU",
+  "version": "15.2",
+  "notes": "Conan 音乐 v15.2 更新说明\n—— 外文歌词官方中文翻译 · 歌词页自动过滤职员表 · 翻译缓存升级\n\n【外文歌词中文翻译修复：像周深《Enough》这类新歌也能整首翻译】\n· 新增酷狗 KRC 官方翻译源：优先读取酷狗自带的官方中文翻译（[language:] 翻译轨），再按时间轴与歌词逐句对齐\n· 之前网易云搜不到《Enough》等新专辑歌曲，点开「译」没有任何中文；现在 53 句正歌全部显示中文翻译\n· 解码采用浏览器原生 DecompressionStream，纯前端完成 KRC 解压与解码，无需额外流量和第三方接口\n· 仍保留网易云翻译兜底，并继续遵守中文歌不翻译、不同歌不乱配的规则\n\n【歌词页大扫除：自动过滤词曲/制作职员表和标题行】\n· 自动识别并隐藏“监制 / 出品人 / 出品 / 制作人 / 词 Lyrics by / 曲 Composed by / 混音 / 母带 / A&R”等职员表\n· 自动去掉开头“歌名 - 歌手”标题行，歌词页不再被十几行制作名单占满，也不会出现能点的播放按钮\n· 中英文职员表都支持过滤，正常歌词不受影响\n\n【翻译缓存升级 v3】\n· 旧版错误翻译缓存自动作废；同一首歌第二次打开直接读本地缓存，不再重复请求\n· 翻译结果、时间轴映射一起缓存，切歌回来秒显示\n\n【版本】\n· 手机版 versionName 15.2（versionCode 41），电脑版 15.2，保持原有签名，可直接覆盖安装",
+  "published_at": "2027-01-01T10:24:43Z",
+  "html_url": "https://github.com/CZY1408/conan-music/releases/tag/v15.2",
+  "tag_name": "v15.2",
+  "apk_url": "https://aka.doubaocdn.com/s/VZ0VDWpLdn",
   "apk_mirrors": [
-    "https://github.com/CZY1408/conan-music/releases/download/v15.1/Conan.apk"
+    "https://github.com/CZY1408/conan-music/releases/download/v15.2/Conan.apk"
   ],
-  "exe_url": "https://github.com/CZY1408/conan-music/releases/download/v15.1/Conan.exe",
-  "exe_mirrors": [],
-  "apk_size": 17626237,
-  "exe_size": 35424658,
-  "apk_sha256": "a0a93a4b77aee8ef2f90537a08fdd9ba1eb7b6203950507a0ddc656d7808f3b7",
-  "exe_sha256": "d4b6a6aabdfd294a8489d9e06842decb13e3b7eecb516dbbcfd0c14708a1a9f5"
+  "exe_url": "https://aka.doubaocdn.com/s/UrcdUGGL9h",
+  "exe_mirrors": [
+    "https://github.com/CZY1408/conan-music/releases/download/v15.2/Conan.exe"
+  ],
+  "apk_size": 16801509,
+  "exe_size": 35426910,
+  "apk_sha256": "2e872d4036d8cdb440f6711eedc9898cca946537c05539f1fdff596637c5e727",
+  "exe_sha256": "edc5ff94417cde4ebd4c7b215fef27e413dbd18a39957c6553705be0afc462f5"
 }
