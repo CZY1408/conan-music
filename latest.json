@@ -1,17 +1,17 @@
 {
-  "version": "15.0",
-  "notes": "Conan 音乐 v15.0 更新说明\n—— 酷狗式灵动歌词 · 跟着每个字跳起来\n\n【酷狗式跳动歌词】当前行整行“活”起来\n· 默认启用全新「酷狗荧光」配色，播放页当前行整句荧光黄绿，唱过的字逐个点亮，未唱的字半透明待机\n· 换到新的一句时整行先弹跳一下再轻轻呼吸，上下相邻的歌词按距离逐级缩小、变淡，层次感像酷狗一样\n· 歌词切句改由 60fps 逐帧驱动，不再等 4Hz 的 timeupdate，换行更跟手、不卡顿\n· 想关掉时：设置 → v15.0 新功能 →「酷狗式跳动歌词」一键开关，可随时切回原版歌词样式\n\n【星火流光】一颗青蓝色星火跟着进度飞\n· 当前歌词行上方有一颗青蓝色星火，从行首飞到行尾，进度跟着这一句的时长走\n· 拖动歌词、点句跳转、暂停、切歌都会立刻重新定位星火，不会乱飘\n· 歌词颜色可在「歌词样式与颜色」里选，新增「酷狗荧光」圆点；选其他颜色后星火与高亮同步换色\n· 浅色模式自动切深绿高亮，白天也清晰；支持系统“减少动态效果”，会自动降级为静态高亮\n\n【拖动选句 + 播放按钮】想去哪句点哪句\n· 上下拖动歌词浏览时，选中的那一行出现流动光带高亮，右侧圆角播放按钮自动显现\n· 点一下播放按钮，立刻跳到这一行开始唱，星火和逐字高亮同步归位\n· 点歌词任意一行也可以直接跳转，拖动过程中不会误触；手机和电脑操作一致\n\n【专注听歌模式也同步升级】\n· 专注（Zen）大字舞台同样套用酷狗荧光、整行弹跳和星火，字号、缩放比例单独适配全屏歌词\n· 设置页新增「v15.0 新功能」分区，包含「酷狗式跳动歌词」开关与「歌词样式与颜色」入口\n· 老的歌词设置全部保留：字号、弹跳幅度、行距、对齐、颜色都能继续微调\n· 全面适配深浅色主题与低端机降级，歌词动画只作用于当前行，长时间播放也保持流畅",
-  "published_at": "2027-01-01T06:42:34Z",
-  "html_url": "https://github.com/CZY1408/conan-music/releases/tag/v15.0",
-  "tag_name": "v15.0",
-  "apk_url": "https://aka.doubaocdn.com/s/ONPznbVwHT",
+  "version": "15.1",
+  "notes": "Conan 音乐 v15.1 更新说明\n—— 手机扫码确认登录 · 13 种 React Bits 动效回归 · 双语歌词大修\n\n【自建“微信式”扫码确认登录】\n· 电脑登录弹窗新增「手机扫码确认登录」：右侧自动生成登录二维码 + 6 位登录码\n· 手机 App 先登录自己的账号，在登录弹窗里点「扫码确认电脑登录」，用相机扫一下电脑上的二维码\n· 手机弹出确认卡片，点「确认登录」后电脑自动登录同一个账号并同步歌单、收藏；全程不经过微信官方审核，零费用\n· 扫码不方便时，也可以在手机里输入电脑屏幕上的 6 位登录码完成确认\n· 二维码 3 分钟有效、一次一码，登录码校验旧消息，防止撞码；原账号密码登录照常可用\n\n【React Bits 风格动态效果回归 + 13 种新动效】\n· 恢复之前为了流畅被关掉的极光、渐变字、Logo 光环、均衡器跳动等效果\n· 新增 13 种动效：Aurora 极光、Gradient Text 渐变字、Shiny Text 流光字、Star Border 星芒边框、Split Text 分字入场、Blur Text 模糊聚焦、Decrypted Text 解码文字、Spotlight Card 聚光卡片、Tilted Card 3D 倾斜卡片、Magnetic Button 磁吸按钮、Click Spark 点击星火、Meteors 流星雨、Orb 光球\n· 设置 → v15.1 新功能 新增「动态特效」总开关，手机端和低配模式会自动降级，关闭后回到轻量静态外观\n\n【双语歌词修复：中文歌不再乱翻译，英文歌不再只翻几句】\n· 之前中文歌也会去匹配同名歌的翻译，出现“宝贝，我的宝贝”这种乱入；现在自动识别歌词语言，中文歌彻底不翻译、不请求翻译接口\n· 英文等外文歌改为用网易云原词与翻译按“歌词文本”逐句对齐，不再只靠时间戳相近匹配；歌词源和网易云时间轴差几秒也能整首翻译\n· 新增整曲时间差兜底、同名歌手时长校验、原词覆盖率校验：不是同一首歌就宁可不翻，不再贴错歌的翻译\n· 翻译缓存升级为 v2，旧的错误翻译缓存自动作废；设置里的「双语歌词」开关继续保留\n\n【版本】\n· 手机版 versionName 15.1（versionCode 40），电脑版 15.1，保持原有签名，可直接覆盖安装",
+  "published_at": "2027-01-01T07:35:14Z",
+  "html_url": "https://github.com/CZY1408/conan-music/releases/tag/v15.1",
+  "tag_name": "v15.1",
+  "apk_url": "https://aka.doubaocdn.com/s/SmUZT3LVfU",
   "apk_mirrors": [
-    "https://github.com/CZY1408/conan-music/releases/download/v15.0/Conan.apk"
+    "https://github.com/CZY1408/conan-music/releases/download/v15.1/Conan.apk"
   ],
-  "exe_url": "https://github.com/CZY1408/conan-music/releases/download/v15.0/Conan.exe",
+  "exe_url": "https://github.com/CZY1408/conan-music/releases/download/v15.1/Conan.exe",
   "exe_mirrors": [],
-  "apk_size": 17531483,
-  "exe_size": 35344395,
-  "apk_sha256": "ecdfd3a269d98716dcaa93e1bc1f2263d20c5e05a7175b1c4d394cd820a3f633",
-  "exe_sha256": "b51c419bcda83961275d6e64bd3554851210ad8cd8f126ea49a7dc43604c66d5"
+  "apk_size": 17626237,
+  "exe_size": 35424658,
+  "apk_sha256": "a0a93a4b77aee8ef2f90537a08fdd9ba1eb7b6203950507a0ddc656d7808f3b7",
+  "exe_sha256": "d4b6a6aabdfd294a8489d9e06842decb13e3b7eecb516dbbcfd0c14708a1a9f5"
 }
